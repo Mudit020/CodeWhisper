@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "question": "How to initialize a new Git repository?",
+    "answer": "To initialize a new Git repository, use the following command:\n\ngit init\n\nThis creates a new .git directory in your current folder, which contains all the necessary Git metadata for the repository.\n\nYou can also initialize a repository in a specific directory:\n\ngit init <directory-name>\n\nAfter initialization, you can start tracking files with:\ngit add .\ngit commit -m \"Initial commit\"",
+    "category": "Git",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["git", "repository", "init", "version control"]
+  },
+  {
+    "id": 2,
+    "question": "How to check Git status?",
+    "answer": "Use the git status command to see the current state of your repository:\n\ngit status\n\nThis shows:\n- Files that have been modified but not staged\n- Files that are staged for commit\n- Untracked files\n- Current branch information\n\nFor a more concise output:\ngit status --short\n\nFor even more detailed information:\ngit status --porcelain",
+    "category": "Git",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["git", "status", "repository", "tracking"]
+  },
+  {
+    "id": 3,
+    "question": "How to add files to Git staging area?",
+    "answer": "To add files to the Git staging area:\n\n# Add specific file\ngit add filename.txt\n\n# Add all files in current directory\ngit add .\n\n# Add all files in repository\ngit add -A\n\n# Add only modified files (not new files)\ngit add -u\n\n# Add files interactively\ngit add -i\n\n# Add files with pattern matching\ngit add *.py\n\nAfter adding files, they are staged and ready to be committed.",
+    "category": "Git",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["git", "add", "staging", "files"]
+  },
+  {
+    "id": 4,
+    "question": "How to commit changes in Git?",
+    "answer": "To commit staged changes:\n\n# Commit with message\ngit commit -m \"Your commit message\"\n\n# Commit with detailed message (opens editor)\ngit commit\n\n# Commit all tracked files (skip staging)\ngit commit -am \"Your commit message\"\n\n# Amend the last commit\ngit commit --amend -m \"New message\"\n\n# Commit with no message (not recommended)\ngit commit --allow-empty-message -m \"\"\n\nBest practices:\n- Write clear, descriptive commit messages\n- Use present tense (\"Add feature\" not \"Added feature\")\n- Keep first line under 50 characters",
+    "category": "Git",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["git", "commit", "changes", "message"]
+  },
+  {
+    "id": 5,
+    "question": "How to create and switch Git branches?",
+    "answer": "To create and switch to a new branch:\n\n# Create and switch to new branch\ngit checkout -b new-branch-name\n\n# Or using newer syntax\ngit switch -c new-branch-name\n\n# Just create branch without switching\ngit branch new-branch-name\n\n# Switch to existing branch\ngit checkout branch-name\n# Or\ngit switch branch-name\n\n# List all branches\ngit branch\n\n# List remote branches\ngit branch -r\n\n# Delete branch\ngit branch -d branch-name\n\n# Force delete branch\ngit branch -D branch-name",
+    "category": "Git",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["git", "branch", "checkout", "switch"]
+  },
+  {
+    "id": 6,
+    "question": "How to merge Git branches?",
+    "answer": "To merge branches in Git:\n\n# Switch to target branch (usually main/master)\ngit checkout main\n\n# Merge feature branch\ngit merge feature-branch\n\n# Merge with no fast-forward (creates merge commit)\ngit merge --no-ff feature-branch\n\n# Merge with squash (combines all commits into one)\ngit merge --squash feature-branch\n\n# Abort a merge in progress\ngit merge --abort\n\n# Resolve merge conflicts manually, then:\ngit add .\ngit commit\n\nBest practices:\n- Always merge into main branch\n- Test before merging\n- Use meaningful commit messages",
+    "category": "Git",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["git", "merge", "branches", "conflicts"]
+  },
+  {
+    "id": 7,
+    "question": "How to push and pull with Git?",
+    "answer": "To push and pull with Git:\n\n# Push current branch to remote\ngit push\n\n# Push specific branch\ngit push origin branch-name\n\n# Push and set upstream\ngit push -u origin branch-name\n\n# Pull latest changes\ngit pull\n\n# Pull from specific remote and branch\ngit pull origin main\n\n# Fetch without merging\ngit fetch\n\n# Pull with rebase\ngit pull --rebase\n\n# Force push (use with caution)\ngit push --force\n\n# Push all branches\ngit push --all origin\n\n# Push tags\ngit push --tags",
+    "category": "Git",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["git", "push", "pull", "remote", "origin"]
+  },
+  {
+    "id": 8,
+    "question": "How to create a Python list?",
+    "answer": "There are several ways to create a Python list:\n\n# Empty list\nmy_list = []\nmy_list = list()\n\n# List with initial values\nmy_list = [1, 2, 3, 4, 5]\nmy_list = ['apple', 'banana', 'cherry']\n\n# List with mixed types\nmy_list = [1, 'hello', 3.14, True]\n\n# List comprehension\nmy_list = [x for x in range(10)]\nmy_list = [x*2 for x in range(5)]\n\n# List from string\nmy_list = list('hello')\n# Result: ['h', 'e', 'l', 'l', 'o']\n\n# List from range\nmy_list = list(range(1, 6))\n# Result: [1, 2, 3, 4, 5]",
+    "category": "Python",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["python", "list", "data structure", "array"]
+  },
+  {
+    "id": 9,
+    "question": "How to iterate over a Python list?",
+    "answer": "There are multiple ways to iterate over a Python list:\n\nmy_list = [1, 2, 3, 4, 5]\n\n# Basic for loop\nfor item in my_list:\n    print(item)\n\n# Loop with index using enumerate\nfor index, item in enumerate(my_list):\n    print(f\"Index {index}: {item}\")\n\n# Loop with range and len\nfor i in range(len(my_list)):\n    print(f\"Index {i}: {my_list[i]}\")\n\n# List comprehension\nsquared = [x**2 for x in my_list]\n\n# Using while loop\ni = 0\nwhile i < len(my_list):\n    print(my_list[i])\n    i += 1\n\n# Iterate in reverse\nfor item in reversed(my_list):\n    print(item)",
+    "category": "Python",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["python", "list", "iteration", "loop", "enumerate"]
+  },
+  {
+    "id": 10,
+    "question": "How to create a Python dictionary?",
+    "answer": "There are several ways to create a Python dictionary:\n\n# Empty dictionary\nmy_dict = {}\nmy_dict = dict()\n\n# Dictionary with key-value pairs\nmy_dict = {'name': 'John', 'age': 30, 'city': 'New York'}\n\n# Dictionary with mixed value types\nmy_dict = {\n    'name': 'Alice',\n    'age': 25,\n    'is_student': True,\n    'grades': [85, 90, 78]\n}\n\n# Dictionary comprehension\nmy_dict = {x: x**2 for x in range(5)}\n# Result: {0: 0, 1: 1, 2: 4, 3: 9, 4: 16}\n\n# Dictionary from two lists\nkeys = ['a', 'b', 'c']\nvalues = [1, 2, 3]\nmy_dict = dict(zip(keys, values))\n# Result: {'a': 1, 'b': 2, 'c': 3}\n\n# Nested dictionary\nmy_dict = {\n    'person1': {'name': 'John', 'age': 30},\n    'person2': {'name': 'Jane', 'age': 25}\n}",
+    "category": "Python",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["python", "dictionary", "dict", "key-value", "data structure"]
+  },
+  {
+    "id": 11,
+    "question": "How to handle exceptions in Python?",
+    "answer": "Python exception handling uses try-except blocks:\n\n# Basic try-except\ntry:\n    result = 10 / 0\nexcept ZeroDivisionError:\n    print(\"Cannot divide by zero\")\n\n# Multiple exception types\ntry:\n    value = int(input(\"Enter a number: \"))\nexcept ValueError:\n    print(\"Invalid number\")\nexcept KeyboardInterrupt:\n    print(\"Operation cancelled\")\n\n# Catch all exceptions\ntry:\n    risky_operation()\nexcept Exception as e:\n    print(f\"An error occurred: {e}\")\n\n# Try-except-else-finally\ntry:\n    file = open('data.txt', 'r')\nexcept FileNotFoundError:\n    print(\"File not found\")\nexcept PermissionError:\n    print(\"Permission denied\")\nelse:\n    print(\"File opened successfully\")\n    content = file.read()\nfinally:\n    if 'file' in locals():\n        file.close()\n\n# Custom exceptions\nclass CustomError(Exception):\n    pass\n\nraise CustomError(\"Something went wrong\")",
+    "category": "Python",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["python", "exception", "error handling", "try-except", "finally"]
+  },
+  {
+    "id": 12,
+    "question": "How to read and write files in Python?",
+    "answer": "Python file operations:\n\n# Reading files\n# Read entire file\nwith open('file.txt', 'r') as file:\n    content = file.read()\n\n# Read line by line\nwith open('file.txt', 'r') as file:\n    for line in file:\n        print(line.strip())\n\n# Read all lines into list\nwith open('file.txt', 'r') as file:\n    lines = file.readlines()\n\n# Writing files\n# Write text to file\nwith open('output.txt', 'w') as file:\n    file.write('Hello, World!')\n\n# Append to file\nwith open('log.txt', 'a') as file:\n    file.write('New log entry\\n')\n\n# Write multiple lines\nlines = ['Line 1\\n', 'Line 2\\n', 'Line 3\\n']\nwith open('output.txt', 'w') as file:\n    file.writelines(lines)\n\n# File modes:\n# 'r' - read (default)\n# 'w' - write (overwrites)\n# 'a' - append\n# 'x' - create (fails if exists)\n# 'b' - binary mode\n# 't' - text mode (default)\n# '+' - read and write",
+    "category": "Python",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["python", "file", "read", "write", "open", "with"]
+  },
+  {
+    "id": 13,
+    "question": "How to create a Python function?",
+    "answer": "Python function creation and usage:\n\n# Basic function\ndef greet():\n    print(\"Hello, World!\")\n\ngreet()\n\n# Function with parameters\ndef greet_person(name):\n    print(f\"Hello, {name}!\")\n\ngreet_person(\"Alice\")\n\n# Function with multiple parameters\ndef add_numbers(a, b):\n    return a + b\n\nresult = add_numbers(5, 3)\nprint(result)  # Output: 8\n\n# Function with default parameters\ndef greet_with_title(name, title=\"Mr.\"):\n    print(f\"Hello, {title} {name}!\")\n\ngreet_with_title(\"Smith\")  # Uses default title\ngreet_with_title(\"Johnson\", \"Dr.\")\n\n# Function with keyword arguments\ndef create_profile(name, age, city=\"Unknown\"):\n    return {\"name\": name, \"age\": age, \"city\": city}\n\nprofile = create_profile(age=25, name=\"Bob\")\n\n# Function with variable arguments\ndef sum_all(*numbers):\n    return sum(numbers)\n\nresult = sum_all(1, 2, 3, 4, 5)\n\n# Function with keyword variable arguments\ndef print_info(**kwargs):\n    for key, value in kwargs.items():\n        print(f\"{key}: {value}\")\n\nprint_info(name=\"Alice\", age=30, city=\"NYC\")",
+    "category": "Python",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["python", "function", "def", "parameters", "arguments", "return"]
+  },
+  {
+    "id": 14,
+    "question": "How to create a Python class?",
+    "answer": "Python class creation and usage:\n\n# Basic class\nclass Person:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n    \n    def greet(self):\n        return f\"Hello, I'm {self.name}\"\n    \n    def get_age(self):\n        return self.age\n\n# Create instance\nperson = Person(\"Alice\", 30)\nprint(person.greet())\nprint(person.get_age())\n\n# Class with class variables\nclass Student:\n    school = \"University of Python\"  # Class variable\n    \n    def __init__(self, name, student_id):\n        self.name = name  # Instance variable\n        self.student_id = student_id\n    \n    @classmethod\n    def from_string(cls, student_info):\n        name, student_id = student_info.split('-')\n        return cls(name, student_id)\n    \n    @staticmethod\n    def is_valid_id(student_id):\n        return len(student_id) == 8\n\n# Inheritance\nclass Employee(Person):\n    def __init__(self, name, age, employee_id):\n        super().__init__(name, age)\n        self.employee_id = employee_id\n    \n    def work(self):\n        return f\"{self.name} is working\"\n\nemployee = Employee(\"Bob\", 35, \"EMP001\")\nprint(employee.greet())\nprint(employee.work())",
+    "category": "Python",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["python", "class", "object", "inheritance", "method", "constructor"]
+  },
+  {
+    "id": 15,
+    "question": "How to use Python list comprehensions?",
+    "answer": "Python list comprehensions provide a concise way to create lists:\n\n# Basic list comprehension\nsquares = [x**2 for x in range(10)]\n# Result: [0, 1, 4, 9, 16, 25, 36, 49, 64, 81]\n\n# With condition\neven_squares = [x**2 for x in range(10) if x % 2 == 0]\n# Result: [0, 4, 16, 36, 64]\n\n# Nested list comprehension\nmatrix = [[i*j for j in range(3)] for i in range(3)]\n# Result: [[0, 0, 0], [0, 1, 2], [0, 2, 4]]\n\n# With multiple conditions\nfiltered = [x for x in range(20) if x % 2 == 0 if x % 3 == 0]\n# Result: [0, 6, 12, 18]\n\n# With else clause\nresult = [x if x % 2 == 0 else 'odd' for x in range(5)]\n# Result: [0, 'odd', 2, 'odd', 4]\n\n# Dictionary comprehension\nsquare_dict = {x: x**2 for x in range(5)}\n# Result: {0: 0, 1: 1, 2: 4, 3: 9, 4: 16}\n\n# Set comprehension\nunique_lengths = {len(word) for word in ['hello', 'world', 'python']}\n# Result: {5, 6}\n\n# Generator expression (similar but uses parentheses)\nsquares_gen = (x**2 for x in range(10))",
+    "category": "Python",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["python", "list comprehension", "comprehension", "generator", "functional"]
+  },
+  {
+    "id": 16,
+    "question": "How to write a basic SQL SELECT query?",
+    "answer": "Basic SQL SELECT query syntax:\n\n# Select all columns from a table\nSELECT * FROM users;\n\n# Select specific columns\nSELECT name, email, age FROM users;\n\n# Select with WHERE condition\nSELECT * FROM users WHERE age > 18;\n\n# Select with multiple conditions\nSELECT * FROM users WHERE age > 18 AND city = 'New York';\n\n# Select with ORDER BY\nSELECT * FROM users ORDER BY name ASC;\nSELECT * FROM users ORDER BY age DESC;\n\n# Select with LIMIT\nSELECT * FROM users LIMIT 10;\n\n# Select with OFFSET (pagination)\nSELECT * FROM users LIMIT 10 OFFSET 20;\n\n# Select distinct values\nSELECT DISTINCT city FROM users;\n\n# Select with LIKE pattern\nSELECT * FROM users WHERE name LIKE 'J%';\nSELECT * FROM users WHERE email LIKE '%@gmail.com';\n\n# Select with IN operator\nSELECT * FROM users WHERE city IN ('New York', 'Los Angeles', 'Chicago');\n\n# Select with BETWEEN\nSELECT * FROM users WHERE age BETWEEN 18 AND 65;\n\n# Select with IS NULL\nSELECT * FROM users WHERE phone IS NULL;",
+    "category": "SQL",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["sql", "select", "query", "database", "where", "order by"]
+  },
+  {
+    "id": 17,
+    "question": "How to insert data into SQL table?",
+    "answer": "SQL INSERT statement examples:\n\n# Insert single row with all columns\nINSERT INTO users (name, email, age, city) \nVALUES ('John Doe', 'john@example.com', 30, 'New York');\n\n# Insert single row (if table has default values)\nINSERT INTO users VALUES ('Jane Smith', 'jane@example.com', 25, 'Los Angeles');\n\n# Insert multiple rows\nINSERT INTO users (name, email, age, city) VALUES\n    ('Alice Johnson', 'alice@example.com', 28, 'Chicago'),\n    ('Bob Wilson', 'bob@example.com', 35, 'Houston'),\n    ('Carol Brown', 'carol@example.com', 22, 'Phoenix');\n\n# Insert with SELECT (copy data from another table)\nINSERT INTO users_backup (name, email, age, city)\nSELECT name, email, age, city FROM users WHERE age > 25;\n\n# Insert with default values\nINSERT INTO users (name, email) VALUES ('Mike Davis', 'mike@example.com');\n\n# Insert with NULL values\nINSERT INTO users (name, email, age, city) \nVALUES ('Sarah Lee', 'sarah@example.com', NULL, 'Seattle');\n\n# Insert with current timestamp\nINSERT INTO users (name, email, created_at) \nVALUES ('Tom Wilson', 'tom@example.com', NOW());",
+    "category": "SQL",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["sql", "insert", "data", "table", "values", "database"]
+  },
+  {
+    "id": 18,
+    "question": "How to update data in SQL table?",
+    "answer": "SQL UPDATE statement examples:\n\n# Update single column for all rows\nUPDATE users SET city = 'Unknown';\n\n# Update with WHERE condition\nUPDATE users SET age = 31 WHERE name = 'John Doe';\n\n# Update multiple columns\nUPDATE users SET age = 26, city = 'San Francisco' WHERE email = 'jane@example.com';\n\n# Update with calculation\nUPDATE products SET price = price * 1.1 WHERE category = 'Electronics';\n\n# Update with subquery\nUPDATE users SET city = 'New York' \nWHERE user_id IN (SELECT user_id FROM orders WHERE total > 1000);\n\n# Update with CASE statement\nUPDATE users SET status = \n    CASE \n        WHEN age >= 18 THEN 'Adult'\n        ELSE 'Minor'\n    END;\n\n# Update with JOIN (MySQL/SQL Server)\nUPDATE users u\nJOIN orders o ON u.user_id = o.user_id\nSET u.last_order_date = o.order_date\nWHERE o.order_date > u.last_order_date;\n\n# Update with LIMIT (MySQL)\nUPDATE users SET status = 'inactive' WHERE last_login < '2023-01-01' LIMIT 100;\n\n# Update with RETURNING (PostgreSQL)\nUPDATE users SET last_login = NOW() \nWHERE user_id = 123 \nRETURNING name, email;",
+    "category": "SQL",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["sql", "update", "modify", "data", "where", "set"]
+  },
+  {
+    "id": 19,
+    "question": "How to delete data from SQL table?",
+    "answer": "SQL DELETE statement examples:\n\n# Delete all rows from table (be careful!)\nDELETE FROM users;\n\n# Delete with WHERE condition\nDELETE FROM users WHERE age < 18;\n\n# Delete with multiple conditions\nDELETE FROM users WHERE age < 18 AND city = 'New York';\n\n# Delete with subquery\nDELETE FROM users \nWHERE user_id IN (SELECT user_id FROM orders WHERE total < 10);\n\n# Delete with JOIN (MySQL/SQL Server)\nDELETE u FROM users u\nJOIN orders o ON u.user_id = o.user_id\nWHERE o.order_date < '2023-01-01';\n\n# Delete with LIMIT (MySQL)\nDELETE FROM users WHERE status = 'inactive' LIMIT 100;\n\n# Delete with RETURNING (PostgreSQL)\nDELETE FROM users WHERE last_login < '2022-01-01'\nRETURNING name, email;\n\n# Delete duplicate rows (keep one)\nDELETE u1 FROM users u1\nINNER JOIN users u2 \nWHERE u1.id > u2.id AND u1.email = u2.email;\n\n# Truncate table (faster than DELETE for all rows)\nTRUNCATE TABLE users;\n\n# Drop table (removes entire table structure)\nDROP TABLE users;",
+    "category": "SQL",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["sql", "delete", "remove", "data", "where", "truncate"]
+  },
+  {
+    "id": 20,
+    "question": "How to use SQL JOINs?",
+    "answer": "SQL JOIN types and examples:\n\n# INNER JOIN (returns matching records from both tables)\nSELECT u.name, o.order_date, o.total\nFROM users u\nINNER JOIN orders o ON u.user_id = o.user_id;\n\n# LEFT JOIN (returns all records from left table)\nSELECT u.name, o.order_date, o.total\nFROM users u\nLEFT JOIN orders o ON u.user_id = o.user_id;\n\n# RIGHT JOIN (returns all records from right table)\nSELECT u.name, o.order_date, o.total\nFROM users u\nRIGHT JOIN orders o ON u.user_id = o.user_id;\n\n# FULL OUTER JOIN (returns all records from both tables)\nSELECT u.name, o.order_date, o.total\nFROM users u\nFULL OUTER JOIN orders o ON u.user_id = o.user_id;\n\n# Multiple JOINs\nSELECT u.name, o.order_date, p.product_name\nFROM users u\nINNER JOIN orders o ON u.user_id = o.user_id\nINNER JOIN order_items oi ON o.order_id = oi.order_id\nINNER JOIN products p ON oi.product_id = p.product_id;\n\n# Self JOIN\nSELECT e1.name AS employee, e2.name AS manager\nFROM employees e1\nLEFT JOIN employees e2 ON e1.manager_id = e2.employee_id;\n\n# JOIN with WHERE condition\nSELECT u.name, o.total\nFROM users u\nINNER JOIN orders o ON u.user_id = o.user_id\nWHERE o.total > 100;\n\n# JOIN with GROUP BY\nSELECT u.name, COUNT(o.order_id) as order_count\nFROM users u\nLEFT JOIN orders o ON u.user_id = o.user_id\nGROUP BY u.user_id, u.name;",
+    "category": "SQL",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["sql", "join", "inner", "left", "right", "outer", "relationships"]
+  },
+  {
+    "id": 21,
+    "question": "How to declare variables in JavaScript?",
+    "answer": "In modern JavaScript, you can declare variables using `let`, `const`, and `var`.\n\n# Using let (reassignable, block-scoped)\nlet myVariable = \"Hello\";\nmyVariable = \"World\";\n\n# Using const (constant, block-scoped)\nconst myConstant = 123;\n// myConstant = 456; // This will throw an error\n\n# Using var (reassignable, function-scoped)\nvar oldVariable = true;\n\nBest practices:\n- Use `const` by default for variables that don't need to change.\n- Use `let` for variables that will be reassigned.\n- Avoid using `var` in modern code to prevent unexpected behavior.",
+    "category": "JavaScript",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["javascript", "variables", "let", "const", "var"]
+  },
+  {
+    "id": 22,
+    "question": "How to write a JavaScript function?",
+    "answer": "You can write JavaScript functions using several syntaxes:\n\n# Function Declaration\nfunction greet(name) {\n  return `Hello, ${name}!`\n}\n\n# Function Expression\nconst greet = function(name) {\n  return `Hello, ${name}!`\n}\n\n# Arrow Function (ES6)\nconst greet = (name) => {\n  return `Hello, ${name}!`\n}\n\n// Single line arrow function with implicit return\nconst greet = (name) => `Hello, ${name}!`\n\n# Function with default parameters\nfunction greet(name = \"Guest\") {\n  return `Hello, ${name}!`\n}\n\n# Function with rest parameters\nfunction sum(...numbers) {\n  return numbers.reduce((total, num) => total + num, 0)\n}\n\n// sum(1, 2, 3) // returns 6",
+    "category": "JavaScript",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["javascript", "function", "es6", "arrow function", "parameters"]
+  },
+  {
+    "id": 23,
+    "question": "How to make a button in HTML?",
+    "answer": "You can create a button in HTML using the `<button>` tag or the `<input>` tag with type `button`.\n\n# Using the <button> tag\n<button type=\"button\">Click Me</button>\n\nThis is the preferred method for creating buttons as it is more semantic and allows for more flexible content inside the button.\n\n# Using the <input> tag\n<input type=\"button\" value=\"Click Me\">\n\nThis method is generally used in forms and is less flexible. The button's text is set by the `value` attribute.\n\n# A button that submits a form\n<button type=\"submit\">Submit Form</button>\n\n# A button that resets a form\n<button type=\"reset\">Reset Form</button>\n\nTo add an action to a button, you would typically use JavaScript to handle the `onclick` event.",
+    "category": "HTML",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["html", "button", "input", "tag", "form"]
+  },
+  {
+    "id": 24,
+    "question": "How to link a CSS file to an HTML document?",
+    "answer": "You can link an external CSS stylesheet to your HTML file using the `<link>` tag placed inside the `<head>` section of your HTML document.\n\n# Link to a CSS file\n<!DOCTYPE html>\n<html>\n<head>\n  <title>My Website</title>\n  <link rel=\"stylesheet\" href=\"styles.css\">\n</head>\n<body>\n  <h1>Hello, World!</h1>\n</body>\n</html>\n\n- The `rel` attribute specifies the relationship between the current document and the linked document. It should always be set to `stylesheet` for CSS files.\n- The `href` attribute specifies the path to your CSS file. The path can be relative (e.g., `styles.css`) or absolute (e.g., `https://example.com/styles.css`).\n\n# Other ways to apply CSS\n- **Internal CSS**: Using a `<style>` tag in the `<head>` section.\n- **Inline CSS**: Using the `style` attribute on an HTML element.",
+    "category": "CSS",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["html", "css", "link", "stylesheet", "head"]
+  },
+  {
+    "id": 25,
+    "question": "How to select HTML elements with CSS?",
+    "answer": "CSS selectors are used to find and style HTML elements. Here are some of the most common ones:\n\n# Universal Selector (selects all elements)\n* {\n  box-sizing: border-box;\n}\n\n# Element Selector (selects by tag name)\nh1 {\n  color: navy;\n}\n\n# Class Selector (selects elements with a specific class)\n.my-class {\n  font-size: 16px;\n}\n\n# ID Selector (selects a single element with a specific ID)\n#my-id {\n  text-align: center;\n}\n\n# Attribute Selector (selects elements with a specific attribute)\n[type=\"text\"] {\n  border: 1px solid gray;\n}\n\n# Descendant Selector (selects an element inside another)\ndiv p {\n  margin: 0;\n}\n\n# Child Selector (selects a direct child of an element)\nul > li {\n  list-style: none;\n}\n\n# Pseudo-class (selects elements based on their state)\na:hover {\n  color: red;\n}\n\ninput:focus {\n  border-color: blue;\n}",
+    "category": "CSS",
+    "created_at": "2024-01-01T00:00:00Z",
+    "tags": ["css", "selector", "html", "class", "id", "attribute"]
+  }
+]
